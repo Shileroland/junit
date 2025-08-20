@@ -7,7 +7,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 @SpringBootTest
-class JuniitApplicationTests {
+class JunitApplicationTests {
 
     Calculator calculator;
 
@@ -28,9 +28,9 @@ class JuniitApplicationTests {
 
     @Test
     void testSubtract() {
-        calculator.subtract(2, 3);
-        int result = calculator.subtract(5, 3);
-        assertEquals(2, result);
+        int result1 = calculator.subtract(3, 2);
+        assertEquals(1, result1);
+
     }
 
 }
